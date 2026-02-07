@@ -97,5 +97,3 @@ Results are printed to stdout and saved to `results.json`.
 |---|---|
 | `benchmark.py` | Main benchmark script |
 | `results.json` | Raw timing data from the last run |
-| `diagnose_ov.py` | OpenVINO device/config diagnostic |
-| `debug_ov.py` | Prompt format debugging for OpenVINO GenAI |
