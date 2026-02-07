@@ -1,0 +1,89 @@
+{
+  "llama_cpp": {
+    "backend": "llama.cpp",
+    "load_time_s": 0.2614057830069214,
+    "runs": [
+      {
+        "run": 1,
+        "total_time_s": 11.875598648999585,
+        "prompt_tokens": 441,
+        "completion_tokens": 421,
+        "tokens_per_sec": 35.45084441157546
+      },
+      {
+        "run": 2,
+        "total_time_s": 10.497605294003733,
+        "prompt_tokens": 441,
+        "completion_tokens": 421,
+        "tokens_per_sec": 40.10438459145312
+      },
+      {
+        "run": 3,
+        "total_time_s": 9.966267525996955,
+        "prompt_tokens": 441,
+        "completion_tokens": 421,
+        "tokens_per_sec": 42.242494384364434
+      },
+      {
+        "run": 4,
+        "total_time_s": 10.599248496000655,
+        "prompt_tokens": 441,
+        "completion_tokens": 421,
+        "tokens_per_sec": 39.719797130792166
+      },
+      {
+        "run": 5,
+        "total_time_s": 10.347062658998766,
+        "prompt_tokens": 441,
+        "completion_tokens": 421,
+        "tokens_per_sec": 40.68787576480551
+      }
+    ],
+    "last_output": "```json\n{\n  \"title\": \"A Light in the Attic\",\n  \"author\": \"Shel Silverstein\",\n  \"price\": 51.77,\n  \"currency\": \"GBP\",\n  \"availability\": \"In stock (22 available)\",\n  \"stock_count\": 22,\n  \"product_type\": \"Books\",\n  \"upc\": \"a897fe39b1053632\",\n  \"num_reviews\": 0,\n  \"star_rating\": 3,\n  \"description_summary\": \"It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of adults, and his drawings always find the funniest bone. When it first came out in 1981, reviewers raved about the book's unique mix of wordplay and wit, earning it a place on bestseller lists for years. The book has sold over 5 million copies worldwide and has been translated into more than 30 languages. This special anniversary edition includes 12 never-before-seen poems and a foreword by the author's estate. The hardcover edition features gilded edges, a silk ribbon bookmark, and a collector's slipcase. Originally published by Harper & Row (now HarperCollins), this edition is ISBN 978-0-06-123456-7.\",\n  \"recommended_age\": 6,\n  \"copies_sold\": 5000000,\n  \"languages_translated\": \"More than 30 languages\",\n  \"special_features\": \"Gilded edges, silk ribbon bookmark, collector's slipcase\",\n  \"category_path\": \"Books > Poetry > A Light in the Attic\"\n}\n```"
+  },
+  "openvino": {
+    "backend": "OpenVINO",
+    "load_time_s": 7.145536987001833,
+    "runs": [
+      {
+        "run": 1,
+        "total_time_s": 15.397464583002147,
+        "completion_tokens": 1024,
+        "tokens_per_sec": 66.5044556186499
+      },
+      {
+        "run": 2,
+        "total_time_s": 15.903234807003173,
+        "completion_tokens": 1024,
+        "tokens_per_sec": 64.38941589097772
+      },
+      {
+        "run": 3,
+        "total_time_s": 15.703625308000483,
+        "completion_tokens": 1024,
+        "tokens_per_sec": 65.20787269919803
+      },
+      {
+        "run": 4,
+        "total_time_s": 15.633059463994869,
+        "completion_tokens": 1024,
+        "tokens_per_sec": 65.50221358515368
+      },
+      {
+        "run": 5,
+        "total_time_s": 15.00327977300185,
+        "completion_tokens": 1024,
+        "tokens_per_sec": 68.25174331832902
+      }
+    ],
+    "last_output": "```json\n{\n  \"title\": \"A Light in the Attic\",\n  \"author\": \"Shel Silverstein\",\n  \"price\": 51.77,\n  \"currency\": \"GBP\",\n  \"availability\": \"In stock (22 available)\",\n  \"stock_count\": 22,\n  \"product_type\": \"Books\",\n  \"upc\": \"a897fe39b1053632\",\n  \"num_reviews\": 0,\n  \"star_rating\": 3,\n  \"description_summary\": \"It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein's 1981, celebrating its 20th anniversary with this special edition includes 12 never-before-seen-poems, a foreword by the author's estate\",\n  ,\n  \"\n\"\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n0\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
+  },
+  "config": {
+    "model": "gemma-3-1b-it",
+    "quantization": "INT4 (Q4_K_M for GGUF, int4_asym group128 for OV)",
+    "task": "text-to-json extraction",
+    "source": "books.toscrape.com product page",
+    "num_runs": 5,
+    "max_tokens": 1024
+  }
+}
